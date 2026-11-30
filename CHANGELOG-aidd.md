@@ -22,6 +22,18 @@ est décrite dans [`README.md`](README.md#la-veille-des-plugins-aidd).
 
 ---
 
+## Contrats d'artefacts vérifiés en fin de tour
+
+*Constaté le 2026-11-27, en montant jusqu'aux tags de plugins du 2026-11-26, postérieurs à la release marketplace v5.14.0.*
+
+Transitions de version : `aidd-context` 2.11.0 → 2.12.0 · `aidd-dev` 2.8.0 → 2.9.0 · `aidd-pm` 2.6.1 → 2.7.0 · `aidd-qa` 1.1.0 → 1.2.0 · `aidd-refine` 3.2.0 → 3.3.0 · `aidd-vcs` 2.5.1 → 2.6.0.
+
+- **Rien de cassant ici** : aucune section `BREAKING CHANGES`, et chaque plugin garde au tag cible la liste de skills de sa version précédente.
+- `aidd-context`, `aidd-dev`, `aidd-pm` et `aidd-refine` livrent un hook `artifacts.cjs` : `PostToolUse` sur `Write|Edit|Bash` note les fichiers écrits, `Stop` les juge contre les contrats du plugin. Les contrats ne visent que des chemins de projet (`aidd_docs/**`, `.claude/skills/*`, `.agents/skills/*`, `.claude/agents/*.md`…). `agent-config` n'en porte aucun. Le vault porte `.agents/skills/` au format routeur francisé, donc un edit de skill y est jugé par le contrat de `aidd-context:04-skill-generate`.
+- `aidd-vcs` ajoute `06-answer-comments`, la réponse aux commentaires de revue d'une PR ou MR.
+
+---
+
 ## Agents sortis d'aidd-dev, checker coupé en reviewer et validator
 
 *Constaté le 2026-11-20, en montant jusqu'au marketplace v5.14.0 (13/11).*

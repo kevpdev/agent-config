@@ -28,6 +28,11 @@
           {
             "type": "command",
             "command": "python3 ~/.claude/scripts/hooks/guard-aidd-skill-lookup.py"
+          },
+          {
+            "type": "command",
+            "command": "command -v hypomnesis >/dev/null 2>&1 && hypomnesis hook claude-code pre-tool-use || true",
+            "timeout": 5
           }
         ]
       }
@@ -61,6 +66,18 @@
           {
             "type": "command",
             "command": "command -v hypomnesis >/dev/null 2>&1 && hypomnesis hook claude-code user-prompt-submit || true",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "command -v hypomnesis >/dev/null 2>&1 && hypomnesis hook claude-code post-tool-use || true",
             "timeout": 5
           }
         ]
