@@ -4,7 +4,7 @@ description: >-
   Veille des plugins du framework AIDD : lit le changelog des versions en attente, en déduit ce qui
   casse dans les skills de ce repo, rédige un plan d'adaptation gardé sur disque, puis applique la
   montée de version et les patchs au moment choisi. Invocation manuelle uniquement, par
-  `/aidd-updates` : le skill met à jour des plugins et patche des fichiers versionnés, deux effets de
+  `/aidd-updates` sous Claude Code et `@aidd-updates` sous OpenCode : le skill met à jour des plugins et patche des fichiers versionnés, deux effets de
   bord qu'un déclenchement probabiliste ne doit pas pouvoir provoquer.
 argument-hint: "rien : le skill lit lui-même l'état du détecteur, qui porte le retard et le plan"
 disable-model-invocation: true
@@ -19,7 +19,7 @@ jour.
 
 ```mermaid
 flowchart TD
-  entree([invocation par /aidd-updates]) --> a01[01 lire-etat]
+  entree([invocation manuelle]) --> a01[01 lire-etat]
   a01 -->|aucun retard| ajour([à jour, rien à faire])
   a01 -->|retard sans plan valide| a02[02 planifier]
   a02 -->|plus tard| garde([plan gardé sur disque])
