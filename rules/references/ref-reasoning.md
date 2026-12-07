@@ -77,4 +77,4 @@ Les autres cas de doc périmée ou manquante rapportés par l'utilisateur n'ont 
 L'audit du 2026-11-03 a envisagé de remplacer deux listes de noms par des descriptions, au motif qu'une liste écrite à la main devient fausse au premier renommage. Elles restent, pour deux raisons.
 
 - **Les 7 règles de `autorite-des-conventions.md`** (« Ce que l'inversion ne touche pas ») forment un périmètre fermé. Une description comme « les règles de travail et de style » laisserait flou si `aidd.md` ou `commit-convention.md` en font partie.
-- **Les 3 actions AIDD citées dans `reasoning.md`** (`04-audit/02-architecture`, `03-assert/02-assert-architecture`, `07-refactor/04-architecture`) existent toutes dans la version installée, vérifié le 2026-11-03 dans `~/.claude/plugins/marketplaces/aidd-framework/plugins/aidd-dev/skills/`.
+- **Les 2 actions AIDD citées dans `reasoning.md`** (`04-audit/02-architecture`, `07-refactor/04-architecture`) existent toutes dans la version installée, vérifié le 2026-12-07 dans `~/.claude/plugins/marketplaces/aidd-framework/plugins/aidd-dev/skills/`.

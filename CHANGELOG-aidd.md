@@ -22,6 +22,20 @@ est décrite dans [`README.md`](README.md#la-veille-des-plugins-aidd).
 
 ---
 
+## `10-learn` réécrit, réponse aux commentaires de revue ajoutée
+
+*Constaté le 2026-12-07, en montant jusqu'au marketplace v5.15.0 (30/11).*
+
+Transitions de version : `aidd-context` 2.11.0 → 2.13.0 · `aidd-dev` 2.8.0 → 2.10.0 · `aidd-orchestrator` 2.5.0 → 2.5.1 · `aidd-pm` 2.6.1 → 2.8.0 · `aidd-refine` 3.2.0 → 3.4.0 · `aidd-vcs` 2.5.1 → 2.6.0.
+
+- **Cassant, non déclaré** : `10-learn` passe au format générateur. `references/assessment.md` disparaît avec ses quatre poids et son vocabulaire de réconciliation (`covered`, `supersedes`, `retracts`), et le skill ne prend plus de scope ni de verdicts : il propose un tableau, puis attend la réponse de l'utilisateur ligne par ligne. Patché dans `skills/doc-sync/` : la délégation de `deliver-memory` tombe au profit de l'édition directe, et `frame-memory` comme `memory-criteria.md` ne citent plus `assessment.md`.
+- **Nouveau** : `aidd-vcs:06-answer-comments` répond aux commentaires de revue d'une PR ou MR. Rien ici ne le cite, et `mr-review` garde son périmètre, relire la MR d'un autre.
+- **Un jeu de règles de skill qui passe de 19 à 20** : `aidd-context/skills/04-skill-generate/references/skill-authoring.md` renumérote tout. `skills/skill-craft/references/skill-authoring-fr.md` se déclarait fork des 19 règles ; sa numérotation est la sienne, R1 à R13, et sa phrase de lignée ne promet plus le jeu gardé. Le fork n'est pas re-forké.
+- Les quatre plugins qui livrent un hook d'artefacts jugé en fin de tour ne visent que des chemins de projet (`aidd_docs/**`, `.claude/skills/*`, `.agents/skills/*`, `.claude/agents/*.md`). Ce repo n'en porte aucun.
+- **Cassant, plus ancien que cette montée** : `rules/reasoning.md` citait `03-assert/02-assert-architecture`, action supprimée depuis aidd-dev 2.8.0, et `skills/doc-sync/actions/05-check-memory.md` citait `02-project-memory/assets/report.md`, que le plugin ne livre pas. Les deux sont corrigés : les actions de conformance d'AIDD sont deux, `04-audit/02-architecture` et `07-refactor/04-architecture`.
+
+---
+
 ## Contrats d'artefacts vérifiés en fin de tour
 
 *Constaté le 2026-11-27, en montant jusqu'aux tags de plugins du 2026-11-26, postérieurs à la release marketplace v5.14.0.*

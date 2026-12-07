@@ -12,7 +12,7 @@ L'anatomie ne se raconte pas, elle se copie : [`skill-template.md`](../assets/sk
 
 ## D'où ça vient, et les cinq deltas
 
-Fork français des 19 règles d'AIDD (`aidd-context:04-skill-generate`, fichier `references/skill-authoring.md`). Le jeu de règles est gardé, cinq choses changent.
+Fork français des règles d'AIDD (`aidd-context:04-skill-generate`, fichier `references/skill-authoring.md`). Le fork garde sa propre numérotation, R1 à R13, et cinq choses changent par rapport au jeu d'en face.
 
 | Delta | Contenu |
 | --- | --- |
