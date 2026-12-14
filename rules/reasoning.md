@@ -84,4 +84,4 @@ Challenger chaque composant contre son alternative la plus simple, isolément, e
 
 **RED FLAG** : « c'est cohérent avec le reste » comme seule justification. Refaire l'analyse hors-contexte.
 
-**EXCEPTION au red flag** : quand une archi documentée fait autorité (ADR, C4, `aidd_docs/memory/`), la cohérence avec elle **est** le critère. Les trois actions de conformance d'AIDD ne mesurent que cet écart, `04-audit/02-architecture`, `03-assert/02-assert-architecture` et `07-refactor/04-architecture`. Sortir de leur pilier casse leur contrat.
+**EXCEPTION au red flag** : quand une archi documentée fait autorité (ADR, C4, `aidd_docs/memory/`), la cohérence avec elle **est** le critère. Les deux actions de conformance d'AIDD ne mesurent que cet écart, `04-audit/02-architecture` et `07-refactor/04-architecture`. Sortir de leur pilier casse leur contrat.

@@ -4,7 +4,7 @@ Ce qui mérite d'exister dans une mémoire AIDD. Lu par `frame-memory` pour tran
 
 ## Ce que ce fichier ajoute à AIDD
 
-AIDD note chaque candidat sur quatre poids (durabilité, réutilisation, pertinence, risque) dans `aidd-context/skills/10-learn/references/assessment.md`, qui fait foi. Ses règles de contenu vivent dans `aidd-context/skills/02-project-memory/references/memory-rules.md`. Aucun des quatre poids ne regarde si le fait est **reconstructible** : un fait durable et risqué peut se relire en trois secondes dans un `pom.xml`. D'où trois dimensions.
+Les règles de contenu d'AIDD vivent dans `aidd-context/skills/02-project-memory/references/memory-rules.md`. Sa règle « Non-derivable » écarte un fait qu'un fichier ouvert reconstruit, sans regarder le **coût** de cette ré-inférence : dix-sept dépôts ou un `pom.xml` tombent dans le même sac. D'où trois dimensions.
 
 | Dimension | Question | Mesure |
 | --- | --- | --- |
@@ -56,4 +56,4 @@ Signaler un doublon nomme les deux chemins et celui qui garde le fait.
 
 ## Contrôle de sortie
 
-Un candidat passe s'il porte le fichier qui le rend inférable ou « aucun », son verdict, et sa réconciliation `10-learn` (`new`, `covered`, `updates`, `supersedes`, `retracts`). Sans fichier ni « aucun », il n'a pas été mesuré.
+Un candidat passe s'il porte le fichier qui le rend inférable ou « aucun », son verdict, et sa réconciliation `10-learn` (`new`, `updates`, `replaces`, `removes`). Sans fichier ni « aucun », il n'a pas été mesuré.

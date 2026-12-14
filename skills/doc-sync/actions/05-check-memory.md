@@ -8,7 +8,7 @@ Les fichiers touchés par `deliver-memory` et le plan cadré. En `--audit`, tout
 
 ## Output
 
-Un rapport au gabarit `aidd-context/skills/02-project-memory/assets/report.md`, écrit sous `aidd_docs/tasks/<aaaa_mm>/<aaaa_mm_jj>_memory-check/report.md`, avec le routage de chaque constat. Aucune édition de mémoire.
+Un rapport écrit sous `aidd_docs/tasks/<aaaa_mm>/<aaaa_mm_jj>_memory-check/report.md`, avec le routage de chaque constat. Aucune édition de mémoire.
 
 ## Process
 
