@@ -480,7 +480,7 @@ l'avertissement en tête de `CHANGELOG-aidd.md` interdit d'écrire ça dans le r
 l'**interface** entre le détecteur qui produit et le skill qui consomme, ce qui garde le skill neutre.
 Les commandes propres à un runtime, l'emplacement du détecteur et la commande de montée, ne vivent que
 dans `skills/aidd-updates/references/detecteur.md`. La ligne de démarrage n'existe que sous Claude Code.
-Sous OpenCode, le skill s'invoque à la main par `/aidd-updates`, mesuré le 2026-11-23 avec OpenCode 1.19.6.
+Sous OpenCode v2, le skill se charge à la main par `@aidd-updates` (doc : https://opencode.ai/docs/skills.md, section Loading).
 
 **Le détecteur lit les deux runtimes.** Sous Claude Code, il lit `~/.claude/plugins/installed_plugins.json`. Sous OpenCode, il lit le manifeste que la CLI AIDD écrit à l'installation globale, `${XDG_CONFIG_HOME:-$HOME/.config}/aidd/manifest.json`. Un runtime absent n'est pas une panne. Un fichier présent mais illisible s'écrit dans `derniere_erreur`, sans masquer l'autre runtime. Pour chaque plugin, la version retenue est la plus basse des runtimes qui l'ont, et le champ `runtimes` de l'état nomme les runtimes où AIDD est installé.
 
@@ -499,7 +499,7 @@ cached value only — fresh OR stale, never network ». Un `SessionStart` qui at
 **Écart assumé à l'échoue-fermé.** Ce script sort toujours en 0, contrairement aux gardes ci-dessus.
 Un garde refuse une action, celui-ci ne fait qu'informer : échouer bruyamment polluerait chaque
 session, et une machine hors réseau n'a rien fait de mal. À la place du code de sortie, toute panne
-s'écrit dans `derniere_erreur`, que `/aidd-updates` affiche avant tout le reste. Rien n'est silencieux
+s'écrit dans `derniere_erreur`, que le skill `aidd-updates` affiche avant tout le reste. Rien n'est silencieux
 pour de bon, rien ne bloque. C'est aussi pourquoi la batterie compte : le code de sortie ne disant
 rien, un détecteur cassé se tait exactement comme un détecteur qui n'a rien trouvé. Son premier cas
 est donc un retard **fabriqué à la main**, et elle s'arrête là s'il échoue plutôt que de rendre un vert
